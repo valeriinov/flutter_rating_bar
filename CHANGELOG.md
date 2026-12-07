@@ -1,3 +1,9 @@
+## 4.0.3
+* Tapping or dragging on the padding of an item rates that item.
+
+## 4.0.2
+* Added `includeOuterPadding` to `RatingBar` and `RatingBarIndicator`.
+
 ## 4.0.1
 * Cleaned up deprecation warnings.
 
